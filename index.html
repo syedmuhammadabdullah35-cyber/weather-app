@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloudy Weather App</title>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="startSlider()">
+
+<div class="background-slider" id="bgSlider"></div>
+
+<div class="container">
+<div class="weather-card">
+
+<h1 class="app-title">Weather App</h1>
+
+<form class="search-form" onsubmit="getweather(); return false;">
+<input type="text" id="cityname" placeholder="Enter City Name..." required>
+<button type="submit">Search</button>
+</form>
+
+<div id="response">
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
